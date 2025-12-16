@@ -1,0 +1,24 @@
+import { mkElemD, mkClassInput, appendMultip } from "./fn.js";
+let container = document.querySelector('#container');
+let screen = mkElemD('screen', 'flex-1', 'bg-white');
+let inputs = mkElemD('inputs', 'flex-2','grid','bg-cream');
+let one = mkClassInput(1,'keys', 'one');
+let two = mkClassInput(2,'keys', 'two');
+let three = mkClassInput(3,'keys', 'three');
+let four = mkClassInput(4,'keys', 'four');
+let five = mkClassInput(5,'keys', 'five');
+let six = mkClassInput(6,'keys', 'six');
+let seven = mkClassInput(7,'keys', 'seven');
+let eight = mkClassInput(8,'keys', 'eight');
+let nine = mkClassInput(9,'keys', 'nine');
+let zero = mkClassInput(0,'keys', 'zero');
+let plus = mkClassInput('+','keys', 'plus');
+let minus = mkClassInput('-','keys', 'minus');
+let divide = mkClassInput('/','keys', 'divide');
+let multip = mkClassInput('*','keys', 'multip');
+let equals = mkClassInput('=','keys', 'equals', 'bg-green');
+let del = mkClassInput('DEL','keys', 'del', 'bg-red');
+let clear = mkClassInput('CLEAR','keys', 'clr', 'bg-light-red');
+
+inputs = appendMultip(inputs,one,two,three,four,five,six,seven,eight,nine,zero,plus,minus,divide,multip,equals,del,clear);
+container = appendMultip(container, screen, inputs);
